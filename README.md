@@ -2,11 +2,9 @@
 
 **Exploratory Data Analysis | Statistical Insights | Business Recommendations**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square) ![SciPy](https://img.shields.io/badge/SciPy-Statistics-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+
 
 A data analytics capstone exploring Indian e-commerce transactions to understand customer returns, delivery performance, payment preferences, regional revenue, customer behaviour and seasonal trends. The project transforms messy transaction data into structured, reproducible analysis and actionable business recommendations.
-
-**C-DAC Kharghar, Navi Mumbai · PG-DBDA · Statistics & Data Insights**
 
 [Explore the notebook](notebooks/capstone-eda.ipynb) · [Cleaning script](scripts/data_cleaning.py) · [Visualizations](visualizations/)
 
@@ -224,7 +222,7 @@ The notebook generates cleaned data, summary tables, charts and PDF reports in t
 
 ## 👨‍💻 About the Project
 
-Created as part of the **PG-DBDA Statistics & Data Insights capstone at C-DAC Kharghar** to demonstrate practical data cleaning, exploratory data analysis, statistical reasoning, business interpretation and reproducible reporting.
+Created to demonstrate practical data cleaning, exploratory data analysis, statistical reasoning, business interpretation and reproducible reporting.
 
 **Skills demonstrated:** Python · Pandas · Data Cleaning · Exploratory Data Analysis · Statistics · Data Visualization · Business Analytics · Git & GitHub
 
